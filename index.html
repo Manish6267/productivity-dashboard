@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Productivity Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-in">
+      <h2>My Dashboard</h2>
+      <div class="theme">
+        <h4>Change Theme</h4>
+      </div>
+    </div>
+  </nav>
+
+  <div id="main">
+
+    <!-- ALL ELEMENTS PAGE -->
+    <section class="allElems">
+
+      <!-- HEADER -->
+      <header>
+        <div class="header1">
+          <h1>--:--:--</h1>
+          <h2>Date</h2>
+          <h2>Ranchi</h2>
+        </div>
+        <div class="header2">
+          <h2>--°C</h2>
+          <h4>Weather</h4>
+          <h3 class="wind">Wind:</h3>
+          <h3 class="humidity">Humidity:</h3>
+          <h3 class="precipitation">Heat Index:</h3>
+        </div>
+      </header>
+
+      <!-- FEATURES -->
+      <div class="allFeatures">
+
+        <div class="elem" id="0">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4" />
+          <h2>To-do List</h2>
+        </div>
+
+        <div class="elem" id="1">
+          <img src="https://images.unsplash.com/photo-1506784365847-bbad939e9335" />
+          <h2>Daily Planner</h2>
+        </div>
+
+        <div class="elem" id="2">
+          <img src="https://images.unsplash.com/photo-1494173853739-c21f58b16055" />
+          <h2>Motivation</h2>
+        </div>
+
+        <div class="elem" id="3">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" />
+          <h2>Pomodoro</h2>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TODO -->
+    <section class="fullElem todo-list-fullpage">
+      <button class="back" id="0">Back</button>
+      <h2>Todo List</h2>
+
+      <div class="todo-container">
+        <div class="addTask">
+          <form>
+            <input id="task-input" type="text" placeholder="Task title" />
+            <textarea placeholder="Details"></textarea>
+
+            <div class="mark-imp">
+              <input type="checkbox" id="check" />
+              <label>Important</label>
+            </div>
+
+            <button>Add Task</button>
+          </form>
+        </div>
+
+        <div class="allTask"></div>
+      </div>
+    </section>
+
+    <!-- DAILY PLANNER -->
+    <section class="fullElem daily-planner-fullpage">
+      <button class="back" id="1">Back</button>
+      <h2>Daily Planner</h2>
+      <div class="day-planner"></div>
+    </section>
+
+    <!-- MOTIVATION -->
+    <section class="fullElem motivational-fullpage">
+      <button class="back" id="2">Back</button>
+
+      <div class="motivation-fullPage-container">
+        <div class="motivation-container">
+          <div class="motivation-wrapper">
+            <div class="motivation-1">
+              <h2>Quote</h2>
+            </div>
+            <div class="motivation-2">
+              <h1>Loading...</h1>
+            </div>
+            <div class="motivation-3">
+              <h2>Author</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POMODORO -->
+    <section class="fullElem pomodoro-fullpage">
+      <button class="back" id="3">Back</button>
+      <h2>Pomodoro Timer</h2>
+
+      <div class="session">Work Session</div>
+
+      <div class="pomo-timer">
+        <h1>25:00</h1>
+        <button class="start-timer">Start</button>
+        <button class="pause-timer">Pause</button>
+        <button class="reset-timer">Reset</button>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
